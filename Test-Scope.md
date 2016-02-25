@@ -12,4 +12,4 @@ JMeter is used to test TE. The following is being tested:
 
  - GML resource document: file:///your-path/ProtectedSites-1.xml
  - The script will checking for the assertion "Test method valid Surface Orientation:Failed to create coordinate transformer"
-  - If this assertion is true then result is displayed like "Test completed as expected (FAILED) "
+  - If this assertion is true then result is displayed like "Test completed as expected (FAILED)"
