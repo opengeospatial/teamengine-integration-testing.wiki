@@ -28,4 +28,4 @@ JMeter is used to test TE. The following is being tested:
 <br/><br />
       -The script will test whether these standards are passed or failed, as per the it's result it will show the status in final result. If test executed successfully then result is (Test run finishes successfully : SUCCESS) and if test is failed then result is(Test run finishes successfully : FAILED).
 
-[NOTE] Steps for execution are here 
+[NOTE] Steps for execution are [here] (https://github.com/opengeospatial/teamengine-integration-testing/blob/MAC-supported-script/README.md)
