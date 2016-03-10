@@ -16,4 +16,16 @@ JMeter is used to test TE. The following is being tested:
 
 - In integration testing we are also testing the GML32 REST API for the GET and POST method.
   
-## 
+
+***
+
+- **We have create the JMeter script for the following standards:**
+
+  * CSW20
+  * SOS10
+  * WMS13
+  * WFS20 
+<br/><br />
+      -The script will test whether these standards are passed or failed, as per the it's result it will show the status in final result. If test executed successfully then result is (Test run finishes successfully : SUCCESS) and if test is failed then result is(Test run finishes successfully : FAILED).
+
+[NOTE] Steps for execution are here 
