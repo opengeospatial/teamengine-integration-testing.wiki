@@ -17,7 +17,7 @@ JMeter is used to test TE. Steps for execution are [here] (https://github.com/op
 - In integration testing we are also testing the GML32 REST API for the GET and POST method.
   
 
-***
+## Others
 
 - **The following  JMeter scripts have been created for the following standards:**
 
