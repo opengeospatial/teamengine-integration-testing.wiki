@@ -1,4 +1,4 @@
-JMeter is used to test TE. The following is being tested:
+JMeter is used to test TE. Steps for execution are [here] (https://github.com/opengeospatial/teamengine-integration-testing/blob/MAC-supported-script/README.md) The following tested have been integreated:
 
 ## KML
 
@@ -19,13 +19,12 @@ JMeter is used to test TE. The following is being tested:
 
 ***
 
-- **We have create the JMeter script for the following standards:**
+- **The following  JMeter scripts have been created for the following standards:**
+
+The script will test whether the reference implementations passed or failed. Results  will be  SUCCESS or FAILED
 
   * CSW20
   * SOS10
   * WMS13
   * WFS20 
-<br/><br />
-      -The script will test whether these standards are passed or failed, as per the it's result it will show the status in final result. If test executed successfully then result is (Test run finishes successfully : SUCCESS) and if test is failed then result is(Test run finishes successfully : FAILED).
 
-[NOTE] Steps for execution are [here] (https://github.com/opengeospatial/teamengine-integration-testing/blob/MAC-supported-script/README.md)
